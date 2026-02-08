@@ -1,0 +1,186 @@
+.about {
+  padding: 6rem 1.5rem;
+  background: var(--color-bg);
+  position: relative;
+}
+
+.about__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.about__inner.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about__description {
+  font-size: 1.05rem;
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+  margin-bottom: 1.25rem;
+}
+
+.about__highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.about__highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.about__highlight-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--gradient-cta);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  box-shadow: var(--shadow-primary);
+}
+
+.about__highlight-item h4 {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 0.1rem;
+}
+
+.about__highlight-item p {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+/* Visual side */
+.about__visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about__image-frame {
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 4 / 5;
+  border-radius: 24px;
+  padding: 4px;
+  background: var(--gradient-gold);
+  box-shadow: var(--shadow-lg);
+}
+
+.about__image-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #F3E5F5 0%, #FCE4EC 50%, #FFF8E1 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.about__decorative-text {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.about__big-emoji {
+  font-size: 5rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+.about__big-emoji--2 {
+  animation-delay: 1.5s;
+}
+
+.about__floating-badge {
+  position: absolute;
+  bottom: -10px;
+  right: -10px;
+  background: var(--gradient-hero);
+  color: white;
+  padding: 1.25rem 1.5rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+  border: 3px solid var(--color-bg);
+}
+
+.about__badge-number {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.about__badge-text {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  margin-top: 0.25rem;
+  opacity: 0.9;
+}
+
+/* Mobile */
+@media (max-width: 1023px) {
+  .about__inner {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .about__text .section-heading {
+    text-align: center !important;
+  }
+
+  .about__text .section-heading__bar {
+    margin: 1rem auto !important;
+  }
+
+  .about__description {
+    text-align: center;
+  }
+
+  .about__highlights {
+    align-items: center;
+  }
+
+  .about__image-frame {
+    max-width: 300px;
+  }
+
+  .about__floating-badge {
+    bottom: -5px;
+    right: 10px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about {
+    padding: 4rem 1rem;
+  }
+
+  .about__image-frame {
+    max-width: 250px;
+  }
+
+  .about__big-emoji {
+    font-size: 3.5rem;
+  }
+}
